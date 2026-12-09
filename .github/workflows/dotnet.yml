@@ -93,7 +93,7 @@ jobs:
         verbose: true
     - name: TestGlance
       if: always()
-      uses: testglance/action@cb65d581466a3f4f45f4bd6e7808cc1a8fb3de5a  # v1
+      uses: testglance/action@b1cf356d282a2c1efb7d4f459aa8db1b27a27651  # v1
       with:
         github-token: ${{ github.token }}
 
@@ -133,6 +133,6 @@ jobs:
           RUN_BILLABLE_TESTS: ${{ github.event_name != 'workflow_dispatch' || inputs.run_billable }}
     - name: TestGlance
       if: always()
-      uses: testglance/action@cb65d581466a3f4f45f4bd6e7808cc1a8fb3de5a  # v1
+      uses: testglance/action@b1cf356d282a2c1efb7d4f459aa8db1b27a27651  # v1
       with:
         github-token: ${{ github.token }}
